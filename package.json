@@ -1,0 +1,22 @@
+{
+  "name": "test-claude-nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless Node.js application on AWS Lambda with PostgreSQL and S3",
+  "scripts": {
+    "build": "npm run build:server && npm run build:infra",
+    "build:server": "cd server && npm run build",
+    "build:infra": "cd infra && npm run build",
+    "test": "npm run test:server",
+    "test:server": "cd server && npm test",
+    "clean": "rm -rf server/dist infra/dist"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "postgresql",
+    "cdk"
+  ],
+  "license": "MIT",
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}

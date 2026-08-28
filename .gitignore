@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+dist/
+coverage/
+*.log
+npm-debug.log*
+
+# AWS CDK
+cdk.out/
+
+# AWS CLI
+.aws/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
